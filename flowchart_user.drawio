@@ -1,0 +1,209 @@
+<mxfile host="app.diagrams.net" modified="2026-11-16T04:21:34+00:00" agent="Antigravity/2.0" version="21.0.0" type="device">
+<diagram id="flowchart-user" name="Flowchart Karyawan (User)">
+  <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1500" math="0" shadow="0">
+    <root>
+      <mxCell id="0" />
+      <mxCell id="1" parent="0" />
+      <mxCell id="usr_title" value="FLOWCHART KARYAWAN (USER) - SISTEM MANAJEMEN LOKER PT TACI" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=18;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+        <mxGeometry x="350" y="20" width="750" height="30" as="geometry" />
+      </mxCell>
+      <mxCell id="usr_sub" value="Alur Operasional &amp;amp; Hak Akses Karyawan (Dimulai dari Saat Login)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#64748B;" vertex="1" parent="1">
+        <mxGeometry x="350" y="50" width="750" height="20" as="geometry" />
+      </mxCell>
+      <mxCell id="u_start" value="Mulai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#D1FAE5;strokeColor=#10B981;strokeWidth=2;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#065F46;" vertex="1" parent="1">
+        <mxGeometry x="630" y="95" width="150" height="45" as="geometry" />
+      </mxCell>
+      <mxCell id="u_form_login" value="Form Login&lt;br&gt;(Halaman Login)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#F3E8FF;strokeColor=#A855F7;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#581C87;" vertex="1" parent="1">
+        <mxGeometry x="615" y="170" width="180" height="50" as="geometry" />
+      </mxCell>
+      <mxCell id="u_input_login" value="Masukan NPK dan&lt;br&gt;Password Karyawan" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#F3E8FF;strokeColor=#A855F7;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#581C87;" vertex="1" parent="1">
+        <mxGeometry x="605" y="250" width="200" height="55" as="geometry" />
+      </mxCell>
+      <mxCell id="u_dec_login" value="NPK &amp;amp; Password&lt;br&gt;sesuai?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;strokeWidth=2;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#92400E;" vertex="1" parent="1">
+        <mxGeometry x="615" y="335" width="180" height="75" as="geometry" />
+      </mxCell>
+      <mxCell id="u_err_login" value="Tampilkan Error:&lt;br&gt;Username Belum Terdaftar! /&lt;br&gt;Password Salah!" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#F43F5E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#881337;" vertex="1" parent="1">
+        <mxGeometry x="360" y="345" width="195" height="55" as="geometry" />
+      </mxCell>
+      <mxCell id="u_session" value="Buat Data Session User:&lt;br&gt;id, npk_log, username, role=&apos;Employee&apos;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#14532D;" vertex="1" parent="1">
+        <mxGeometry x="595" y="440" width="220" height="50" as="geometry" />
+      </mxCell>
+      <mxCell id="u_redir" value="Redirect ke Halaman&lt;br&gt;Locker Pribadi (/locker_pribadi)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#6366F1;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E1B4B;" vertex="1" parent="1">
+        <mxGeometry x="595" y="520" width="220" height="50" as="geometry" />
+      </mxCell>
+      <mxCell id="u_menu_bar" value="Menu &amp;amp; Fitur Karyawan (Employee):&lt;br&gt;1. Lihat Locker Pribadi | 2. Lapor Kerusakan Loker | 3. Request Loker Baru | 4. Logout" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#334155;" vertex="1" parent="1">
+        <mxGeometry x="410" y="600" width="590" height="50" as="geometry" />
+      </mxCell>
+      <mxCell id="ue1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="u_start" target="u_form_login">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="u_form_login" target="u_input_login">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="u_input_login" target="u_dec_login">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue4" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="u_dec_login" target="u_err_login">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" edge="1" parent="1" source="u_err_login" target="u_input_login">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue6" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="u_dec_login" target="u_session">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="u_session" target="u_redir">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="u_redir" target="u_menu_bar">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="um1_title" value="1. Lihat Locker Pribadi" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#6366F1;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E1B4B;" vertex="1" parent="1">
+        <mxGeometry x="60" y="690" width="180" height="45" as="geometry" />
+      </mxCell>
+      <mxCell id="um1_desc" value="Menampilkan Kartu Loker Aktif:&lt;br&gt;&amp;bull; Nomor Loker, Baris, &amp;amp; Lokasi Gedung&lt;br&gt;&amp;bull; Tanggal Mulai Penempatan&lt;br&gt;&amp;bull; Status Loker (Aktif Digunakan)&lt;br&gt;&amp;bull; Ringkasan Statistik Loker &amp;amp; Seksi&lt;br&gt;&amp;bull; Riwayat &amp;amp; Status Laporan Kerusakan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#6366F1;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E1B4B;" vertex="1" parent="1">
+        <mxGeometry x="50" y="765" width="200" height="115" as="geometry" />
+      </mxCell>
+      <mxCell id="ue_m1_1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;;exitX=0.15;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="u_menu_bar" target="um1_title">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m1_2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um1_title" target="um1_desc">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="um2_title" value="2. Lapor Kerusakan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#F43F5E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#881337;" vertex="1" parent="1">
+        <mxGeometry x="370" y="690" width="180" height="45" as="geometry" />
+      </mxCell>
+      <mxCell id="um2_cond" value="Validasi:&lt;br&gt;Loker masih aktif &amp;amp;&lt;br&gt;belum ada laporan pending?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;strokeWidth=2;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#92400E;" vertex="1" parent="1">
+        <mxGeometry x="375" y="765" width="170" height="75" as="geometry" />
+      </mxCell>
+      <mxCell id="um2_err" value="Tampilkan Error:&lt;br&gt;&apos;Laporan Gagal&apos;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#F43F5E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#881337;" vertex="1" parent="1">
+        <mxGeometry x="200" y="775" width="140" height="55" as="geometry" />
+      </mxCell>
+      <mxCell id="um2_modal" value="Tampilkan Modal Form Laporan:&lt;br&gt;Pilih Alasan Kerusakan (Kunci Rusak,&lt;br&gt;Kunci Hilang, Pintu Rusak, Body Penyok, dll.)&lt;br&gt;&amp;amp; Input Catatan/Keterangan" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#F3E8FF;strokeColor=#A855F7;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#581C87;" vertex="1" parent="1">
+        <mxGeometry x="360" y="875" width="200" height="85" as="geometry" />
+      </mxCell>
+      <mxCell id="um2_save_rep" value="1. Simpan Data Laporan Kerusakan&lt;br&gt;ke tabel locker_reports (status: &apos;Pending&apos;)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#6366F1;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E1B4B;" vertex="1" parent="1">
+        <mxGeometry x="360" y="990" width="200" height="60" as="geometry" />
+      </mxCell>
+      <mxCell id="um2_update_lkr" value="2. Tandai Status Loker Menjadi &apos;Rusak&apos;&lt;br&gt;(Locker_model::update_locker_status)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#F43F5E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#881337;" vertex="1" parent="1">
+        <mxGeometry x="360" y="1075" width="200" height="55" as="geometry" />
+      </mxCell>
+      <mxCell id="um2_auto_req" value="3. Otomatis Buat Tiket Permohonan&lt;br&gt;Loker Pengganti ke Antrian Admin&lt;br&gt;(Tabel requests, status: &apos;pending&apos;)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#14532D;" vertex="1" parent="1">
+        <mxGeometry x="360" y="1155" width="200" height="75" as="geometry" />
+      </mxCell>
+      <mxCell id="um2_notif" value="Tampilkan Notifikasi Sukses:&lt;br&gt;&apos;Laporan Terkirim &amp;amp; Permintaan Pengganti Diproses&apos;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#14532D;" vertex="1" parent="1">
+        <mxGeometry x="360" y="1255" width="200" height="60" as="geometry" />
+      </mxCell>
+      <mxCell id="ue_m2_1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;;exitX=0.45;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="u_menu_bar" target="um2_title">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m2_2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um2_title" target="um2_cond">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m2_3" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um2_cond" target="um2_err">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m2_4" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um2_cond" target="um2_modal">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m2_5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um2_modal" target="um2_save_rep">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m2_6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um2_save_rep" target="um2_update_lkr">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m2_7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um2_update_lkr" target="um2_auto_req">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m2_8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um2_auto_req" target="um2_notif">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="um3_title" value="3. Request Loker Baru" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#6366F1;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E1B4B;" vertex="1" parent="1">
+        <mxGeometry x="680" y="690" width="180" height="45" as="geometry" />
+      </mxCell>
+      <mxCell id="um3_form" value="Buka Form Pengajuan (/tambah_locker):&lt;br&gt;Input NPK, Nama, Seksi, Gender" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#F3E8FF;strokeColor=#A855F7;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#581C87;" vertex="1" parent="1">
+        <mxGeometry x="670" y="765" width="200" height="65" as="geometry" />
+      </mxCell>
+      <mxCell id="um3_dec_emp" value="Data NPK Sudah Ada&lt;br&gt;di Tabel Employees?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;strokeWidth=2;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#92400E;" vertex="1" parent="1">
+        <mxGeometry x="680" y="860" width="180" height="75" as="geometry" />
+      </mxCell>
+      <mxCell id="um3_emp_ins" value="Insert Data Karyawan Baru&lt;br&gt;ke tabel employees" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#6366F1;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E1B4B;" vertex="1" parent="1">
+        <mxGeometry x="550" y="960" width="170" height="55" as="geometry" />
+      </mxCell>
+      <mxCell id="um3_req_ins" value="Insert Permohonan Loker Baru&lt;br&gt;ke tabel requests (status: &apos;pending&apos;)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#14532D;" vertex="1" parent="1">
+        <mxGeometry x="670" y="1045" width="200" height="65" as="geometry" />
+      </mxCell>
+      <mxCell id="um3_notif" value="Redirect &amp;amp; Tampilkan Notifikasi:&lt;br&gt;&apos;Request Terkirim ke Admin&apos;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#14532D;" vertex="1" parent="1">
+        <mxGeometry x="670" y="1140" width="200" height="55" as="geometry" />
+      </mxCell>
+      <mxCell id="ue_m3_1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;;exitX=0.75;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="u_menu_bar" target="um3_title">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m3_2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um3_title" target="um3_form">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m3_3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um3_form" target="um3_dec_emp">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m3_4" value="Belum" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um3_dec_emp" target="um3_emp_ins">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m3_5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um3_emp_ins" target="um3_req_ins">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m3_6" value="Sudah" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um3_dec_emp" target="um3_req_ins">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m3_7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um3_req_ins" target="um3_notif">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="um4_title" value="4. Logout" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#F43F5E;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#881337;" vertex="1" parent="1">
+        <mxGeometry x="980" y="690" width="140" height="45" as="geometry" />
+      </mxCell>
+      <mxCell id="um4_act" value="Konfirmasi Logout &amp;rarr;&lt;br&gt;Hapus Session (sess_destroy)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#6366F1;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E1B4B;" vertex="1" parent="1">
+        <mxGeometry x="960" y="765" width="180" height="50" as="geometry" />
+      </mxCell>
+      <mxCell id="um4_end" value="Selesai&lt;br&gt;(Kembali ke Form Login)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#FEE2E2;strokeColor=#EF4444;strokeWidth=2;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#991B1B;" vertex="1" parent="1">
+        <mxGeometry x="970" y="845" width="160" height="45" as="geometry" />
+      </mxCell>
+      <mxCell id="ue_m4_1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;;exitX=0.95;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="u_menu_bar" target="um4_title">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m4_2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um4_title" target="um4_act">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+      <mxCell id="ue_m4_3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#1E293B;" edge="1" parent="1" source="um4_act" target="um4_end">
+        <mxGeometry relative="1" as="geometry">
+        </mxGeometry>
+      </mxCell>
+    </root>
+  </mxGraphModel>
+</diagram>
+</mxfile>
